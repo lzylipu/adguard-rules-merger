@@ -6,13 +6,13 @@
 
 ---
 
-> 🛡️ Pulls 16 DNS-native filter sources every 5 hours (plus 4 whitelist sources), auto-merges and deduplicates them, filters out browser-only rules for DNS-layer compatibility, and publishes three files via GitHub Pages: `blocklist.txt` (standard), `blocklist-full.txt` (full) and `whitelist.txt`.
+> 🛡️ Pulls 16 DNS-native filter sources five times a day (plus 4 whitelist sources), auto-merges and deduplicates them, filters out browser-only rules for DNS-layer compatibility, and publishes three files via GitHub Pages: `blocklist.txt` (standard), `blocklist-full.txt` (full) and `whitelist.txt`.
 
 ---
 
 ## ✨ Core Features
 
-- 🔄 **Auto Update** — Pulls 16 DNS-native rule sources every 5 hours, merges and deduplicates automatically
+- 🔄 **Auto Update** — Pulls 16 DNS-native rule sources five times a day, merges and deduplicates automatically
 - 🔒 **DNS-Pure Compatibility** — Automatically filters out browser-only rules, keeping only DNS-layer applicable ones; converts hosts and bare-domain lists to `||domain^` format
 - 🎯 **Cross-source Dedup** — Global domain deduplication to reduce redundancy
 - 🛡️ **Whitelist Protection** — The standard build applies the whitelist automatically; the full build requires a separate whitelist subscription (against false positives)
@@ -46,7 +46,7 @@ For per-source rule counts, see the [Chinese README](./README.md#-规则来源�
 1. Open **AdGuard Home** → **Filters** → **DNS blocklists**
 2. Add: `https://lzylipu.github.io/adguard-rules-merger/blocklist.txt`
 3. Add the whitelist: `https://lzylipu.github.io/adguard-rules-merger/whitelist.txt`
-4. ✅ Done. Rules auto-update every 5 hours.
+4. ✅ Done. Rules auto-update five times a day (UTC 21/02/07/12/16).
 
 ### Option B — Full (maximum blocking)
 
@@ -69,7 +69,7 @@ merge.py ◀──────────────────────�
    └───▶ README.md (auto-updated rule counts) ◀── CI
 ```
 
-**Automation flow**: every 5 hours (cron) or on push → download sources → merge & dedup → apply whitelist (standard build) → publish to gh-pages → update stats in README.
+**Automation flow**: five scheduled runs a day (UTC 21/02/07/12/16) or on push → download sources → merge & dedup → apply whitelist (standard build) → publish to gh-pages → update stats in README.
 
 ## 🔧 Custom Maintenance
 
@@ -97,7 +97,7 @@ A: The full build carries massive lists (Hagezi-Pro, 217heidai, …) that freque
 A: The merge script has built-in core-domain protection and automatically skips youtube.com, google.com, baidu.com, etc. to prevent breakage.
 
 **Q: How often do rules update?**
-A: Every 5 hours automatically. Editing `sources.yaml` and pushing also triggers an immediate rebuild.
+A: Five times a day (UTC 21/02/07/12/16, i.e. roughly 05/10/15/20 and 00 Beijing time). Editing `sources.yaml` and pushing, or a manual run from the Actions tab, rebuilds immediately.
 
 ## 📄 License
 

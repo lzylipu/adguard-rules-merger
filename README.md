@@ -8,11 +8,9 @@
 
 ---
 
-[中文] | [English](#-english)
-
 ## ✨ 核心特性
 
-- 🔄 **自动更新** — 每 5 小时拉取 16 个 DNS 原生规则源，自动合并去重
+- 🔄 **自动更新** — 每天 5 次（UTC 21/02/07/12/16 点）拉取 16 个 DNS 原生规则源，自动合并去重
 - 🔒 **DNS 纯兼容** — 自动过滤浏览器专用规则，只保留 DNS 层可用的
 - 🎯 **跨源去重** — 全局域名去重，减少冗余
 - 🛡️ **白名单保护** — 标准版自动应用白名单；完整版需手动订阅（防误杀）
@@ -86,7 +84,7 @@
 1. 打开 **AdGuard Home** → **过滤器** → **DNS 拦截列表**
 2. 添加: `https://lzylipu.github.io/adguard-rules-merger/blocklist.txt`
 3. 添加白名单: `https://lzylipu.github.io/adguard-rules-merger/whitelist.txt`
-4. ✅ 完成。规则每 5 小时自动更新，无需手动干预。
+4. ✅ 完成。规则每天自动更新 5 次（UTC 21/02/07/12/16 点），无需手动干预。
 
 ### 方案 B：完整版（极致拦截）
 
@@ -113,7 +111,7 @@ merge.py ◀──────────────────────�
 
 ### 自动化流程
 
-1. **触发**: 每 5 小时 (Cron) 或 推送 `sources.yaml`/`merge.py`
+1. **触发**: 定时 Cron（每天 5 次：UTC 21/02/07/12/16 点）或推送 `sources.yaml`/`merge.py`
 2. **拉取**: 下载 16 个拦截源 + 4 个白名单源到 `sources/` 目录
 3. **转换**: 自动将 hosts（`0.0.0.0 域名`）和裸域名格式转成 AG 兼容 `||域名^` 规则
 4. **合并**: 解析规则，过滤非 DNS 格式 + 核心域名保护，全局去重
@@ -150,26 +148,17 @@ A: 完整版包含海量规则（如 Hagezi-Pro, 217heidai），极易误杀国�
 A: 脚本内置核心域名保护，自动跳过 youtube.com、google.com、baidu.com 等核心服务。防止误杀。
 
 **Q: 规则多久更新？**
-A: 每 5 小时自动运行一次。手动修改 `sources.yaml` 也可立即触发。
+A: 每天 5 次（UTC 21/02/07/12/16 点）自动运行，对应北京时间约 05/10/15/20 点和次日 00 点。手动改 `sources.yaml` 或到 Actions 页手动触发也会立即跑一次。
 
 ---
 
-## 🇬🇧 English Summary
+## 🇬🇧 English
 
-**Core Features**: Auto-merge 16 DNS-native filter sources + 4 whitelist sources every 5 hours, DNS-only compatible rules, cross-source deduplication, core domain protection (youtube.com, google.com, etc.), local caching for stability.
-
-**Subscribe**:
-- **Standard** (Recommended): `blocklist.txt` (includes whitelist)
-- **Full** (Aggressive): `blocklist-full.txt` (requires separate `whitelist.txt`)
-- **Whitelist**: `whitelist.txt` (prevents false positives)
-
-**Sources**: Standard (8) + Full Extras (8) + Whitelist (4 + 47 custom).
-
-**Note on GOODBYEADS**: Migrated from deleted `868864/DNS_RULE` to `8680/GOODBYEADS`.
+完整英文说明见 [README_EN.md](./README_EN.md)。
 
 ---
 
-*Last updated: 2026-10-08 | Version v4.1 (local mode)*
+*Last updated: 2026-12-05 | Version v4.1 (local mode)*
 
 ---
 
