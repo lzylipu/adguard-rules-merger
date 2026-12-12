@@ -24,12 +24,13 @@ class TestAdGuardRulesMerger(unittest.TestCase):
             "sub.ads.example.com": "||sub.ads.example.com^",
             "keep.example.org": "||keep.example.org^",
         }
-        deduped = merge.drop_subdomain_redundancy(dict(domain_map))
-        self.assertIn("ads.example.com", deduped)
-        self.assertNotIn("sub.ads.example.com", deduped)
-        self.assertIn("keep.example.org", deduped)
+        merge.drop_subdomain_redundancy(domain_map)
+        self.assertIn("ads.example.com", domain_map)
+        self.assertNotIn("sub.ads.example.com", domain_map)
+        self.assertIn("keep.example.org", domain_map)
 
-        filtered = merge.apply_whitelist(dict(deduped), {"ads.example.com"})
+        filtered, removed = merge.apply_whitelist(dict(domain_map), {"ads.example.com"})
+        self.assertEqual(removed, 1)
         self.assertNotIn("ads.example.com", filtered)
         self.assertIn("keep.example.org", filtered)
 
