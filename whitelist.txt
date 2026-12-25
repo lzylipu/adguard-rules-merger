@@ -1,8 +1,8 @@
 ! ✅ AdGuard Home Merged DNS Whitelist
 ! Auto-merged by adguard-rules-merger v4 (local mode)
-! Updated: 2026-11-27 03:38:06 (UTC+8)
-! Sources: 4 upstream + 47 custom
-! Rules: 8,392 (DNS-only, deduped)
+! Updated: 2026-12-25 22:59:37 (UTC+8)
+! Sources: 4 upstream + 48 custom
+! Rules: 8,393 (DNS-only, deduped)
 ! ============================================================
 @@||*-go.kelkoogroup.net^
 @@||*cdn.exponea.com^
@@ -8365,6 +8365,7 @@
 ||epic.z74d.top^
 ||gitee.com^
 ||h.trace.qq.com^
+||in-addr.arpa^
 ||jsdelivr.net^
 ||jubt.top^
 ||lf26-cdn-tos.bytecdntp.com^

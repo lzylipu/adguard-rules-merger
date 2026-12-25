@@ -1,8 +1,8 @@
 ! 🛡️ AdGuard Home Merged DNS Blocklist
 ! Auto-merged by adguard-rules-merger v4 (local mode)
-! Updated: 2026-11-27 03:38:06 (UTC+8)
-! Sources: 8 blocklist + whitelist(47 custom)
-! Rules: 283,023 (DNS-only, domain-deduped)
+! Updated: 2026-12-25 22:59:37 (UTC+8)
+! Sources: 8 blocklist + whitelist(48 custom)
+! Rules: 283,052 (DNS-only, domain-deduped)
 ! Edition: Standard (recommended, whitelisted)
 ! License: https://github.com/lzylipu/adguard-rules-merger
 ! ============================================================
@@ -20724,6 +20724,7 @@
 ||amyhated.com^
 ||amylatedecesshoidens.cfd^
 ||amyloncarvy.cyou^
+||amylumauster.rest^
 ||amyqfx-cdn-settings.appsflyersdk.com^
 ||amyqfx-inapps.appsflyersdk.com^
 ||amyqfx-launches.appsflyersdk.com^
@@ -35989,6 +35990,7 @@
 ||baggyrepackingrocky.com^
 ||baghlashofars.qpon^
 ||baglanbize.net^
+||bagmenmusquaw.rest^
 ||bagmvd.mister-auto.be^
 ||bagnesvivax.shop^
 ||bagnfqmhhbkdt.online^
@@ -53915,6 +53917,7 @@
 ||copperegg.com^
 ||copperstills.net^
 ||coppingdabberspyrobi.cfd^
+||coppssomasloatuko.cfd^
 ||copraswhist.cfd^
 ||cops.policestresscourse.com^
 ||copshoproom.com^
@@ -53960,6 +53963,7 @@
 ||corbinatoda.cfd^
 ||cordbraghare.com^
 ||cordclck.cc^
+||corderstalons.cyou^
 ||cordialbail.com^
 ||cordinghology.info^
 ||cordjrzruuraf.online^
@@ -65672,6 +65676,7 @@
 ||dedig8-cdn-settings.appsflyersdk.com^
 ||dedig8-conversions.appsflyersdk.com^
 ||dedig8-dlsdk.appsflyersdk.com^
+||dedolingtow.com^
 ||dedspac.ru^
 ||deducedcallid.cfd^
 ||deductgreedyheadroom.com^
@@ -68417,6 +68422,7 @@
 ||dkc7dev.com^
 ||dkcarxqotiviv.website^
 ||dkclxi.sitkagear.com^
+||dkcytgjitmlkd.space^
 ||dkdst.coopsleepgoods.com^
 ||dkeaf.labelland.com^
 ||dkeer.greenleafblends.us^
@@ -75844,6 +75850,7 @@
 ||ejrzeehyqboza.website^
 ||ejs7jr-cdn-settings.appsflyersdk.com^
 ||ejs7jr-launches.appsflyersdk.com^
+||ejsiwjlkalxgy.site^
 ||ejsxzsisfbvfm.online^
 ||ejtaxdjeidkrr.site^
 ||ejtm.com^
@@ -85312,6 +85319,7 @@
 ||fo4ifu-cdn-settings.appsflyersdk.com^
 ||fo72jlzh6m44jyjhmzyor.cyou^
 ||foaltax.com^
+||foamierazotin.cfd^
 ||foamtek.ca^
 ||foapsovi.net^
 ||foatk.eczemahoneyco.com^
@@ -108438,6 +108446,7 @@
 ||idrisidzyzzyvagaes.cyou^
 ||ids-dmp.vpadn.com^
 ||idsaled.de^
+||idselenchiuploop.cyou^
 ||idsequoia.ai^
 ||idsfq.katespade.de^
 ||idsmodules.com^
@@ -110454,7 +110463,6 @@
 ||imzahrwl.xyz^
 ||in-ad-lgsmartad-com.aws-prd.net^
 ||in-ad-mkt-vivofs.vivoglobal.com^
-||in-addr.arpa^
 ||in-adlog.vivoglobal.com^
 ||in-adreq.vivoglobal.com^
 ||in-adsjssdk.vivoglobal.com^
@@ -118347,6 +118355,7 @@
 ||jznogdxshfuqk.site^
 ||jzokkeaebbjbw.top^
 ||jzoxch.menswearhouse.com^
+||jzpflrsdutrjn.com^
 ||jzpkzf-cdn-settings.appsflyersdk.com^
 ||jzprtb.1stdibs.com^
 ||jzq915.playmobil.com^
@@ -153203,6 +153212,7 @@
 ||mobalyzer.net^
 ||mobaviet.shop^
 ||mobclix.com^
+||mobclorzgxczo.site^
 ||mobday.com^
 ||mobdxuycnrdfw.website^
 ||mobedmeeters.cfd^
@@ -154333,6 +154343,7 @@
 ||mountainbike-hotel-harz.de^
 ||mountainbikerabatt.com^
 ||mountainebikeprices.com^
+||mountainmoon.me^
 ||mountainous-statement.com^
 ||mountainsubmerge.com^
 ||mountainwillow.pro^
@@ -156685,6 +156696,7 @@
 ||mz91004124881stpe.4level1.com^
 ||mzaecupkjfnxx.online^
 ||mzafanowhdcpc.space^
+||mzaprkzksjutg.site^
 ||mzb60mu3z7.com^
 ||mzbdchylttylu.site^
 ||mzbdzmuldbkfw.website^
@@ -160977,6 +160989,7 @@
 ||nrwunwdxsvcct.online^
 ||nrwwxk.bushido-sport.pl^
 ||nryfifdmpeotb.site^
+||nryohldubpu.in^
 ||nryrdmggbqsql.site^
 ||nrzfje.ririnco.com^
 ||nrzqmdwfqfqse.space^
@@ -168241,6 +168254,7 @@
 ||panhardware.com^
 ||panhasunfunny.qpon^
 ||panickypancake.com^
+||paniscamaroon.cfd^
 ||panjabis.panjabihat.com^
 ||pankratiusgarten.de^
 ||panmanupgazeschazan.cyou^
@@ -170534,6 +170548,7 @@
 ||pfqndecyikdrm.site^
 ||pfrlonhkozhuc.online^
 ||pfrnknpahsnwe.online^
+||pfstwurybcqnv.space^
 ||pfucg.nothingnew.com^
 ||pfudbcdkkudqp.space^
 ||pfudp.saltair.com^
@@ -179971,6 +179986,7 @@
 ||qstdgyhrnvyij.space^
 ||qstmn.getevo.ai^
 ||qsuhkuafwefye.site^
+||qsuhnxxdlrcoq.space^
 ||qsuper.ecomms.qsuper.qld.gov.au^
 ||qsuyonnbxx.com^
 ||qsvdftnuckecq.site^
@@ -180796,6 +180812,7 @@
 ||qy4l27p9f.com^
 ||qyacwholjhdmt.space^
 ||qyalgyfsshg.com^
+||qyatbxovmbznu.website^
 ||qyatej.bocage.fr^
 ||qybjkr.mlynoliwski.pl^
 ||qybratedbxyac.online^
@@ -187543,6 +187560,7 @@
 ||ruikwyqprpluu.space^
 ||ruilt.corporatecasuals.com^
 ||ruinatethongs.cyou^
+||ruinerthermes.rest^
 ||ruinousfury.com^
 ||ruinousmanipulation.com^
 ||ruinxycqpamgj.site^
@@ -242336,6 +242354,7 @@
 ||tdcegypt.com^
 ||tdctwqxdymoej.online^
 ||tddexpresslogistics.com^
+||tddkvvwklmstj.online^
 ||tddmp.com^
 ||tdeaymhodqqgm.space^
 ||tdedv.tires-easy.com^
@@ -242408,6 +242427,7 @@
 ||tdnkqm-inapps.appsflyersdk.com^
 ||tdnkqm-launches.appsflyersdk.com^
 ||tdnqgundzquge.website^
+||tdomsolixtscy.site^
 ||tdor-smetrics.td.com^
 ||tdosmagsmlpxp.com^
 ||tdoxvlhvoyfld.site^
@@ -245296,6 +245316,7 @@
 ||tinnocknabla.cfd^
 ||tinnong.info^
 ||tinnong.xyz^
+||tinoeuihzkbup.website^
 ||tinql.com^
 ||tinsukien2021vn.com^
 ||tinsus.com^
@@ -259502,6 +259523,7 @@
 ||untypedgyratedeltaic.cyou^
 ||unudk.protecttheplant.com^
 ||unultrareenter.com^
+||unurnalgedo.click^
 ||unusedbevors.cfd^
 ||unuseia.shop^
 ||unusual.ai^$third-party
@@ -262626,6 +262648,7 @@
 ||vcegpu.libas.com.tr^
 ||vcejxz.interiors.fr^
 ||vcenygfcoyias.site^
+||vcfnuuwqrxtje.website^
 ||vcfqlfgziaoze.online^
 ||vcgaj.poseidn.com^
 ||vcgfucemisrzr.online^
@@ -266290,6 +266313,7 @@
 ||vtgpnruskvazz.online^
 ||vthsl.samedelman.com^
 ||vtiiz.montanasilversmiths.com^
+||vtioolikfmbvb.online^
 ||vtipshop.today^
 ||vtiucjfiahqdz.space^
 ||vtjdhnbnalhas.space^
@@ -270212,6 +270236,7 @@
 ||whizzco.com^
 ||whizzedargala.shop^
 ||whizzunurned.cfd^
+||whjfhdbbilhaa.site^
 ||whjre.com^
 ||whkhct2lnf.com^
 ||whktbjdqfxfle.online^
@@ -271878,6 +271903,7 @@
 ||wqwkta.casadopapel.com.br^
 ||wqwoynnxgujac.online^
 ||wqwuidvvwakii.online^
+||wqxeevaetszmn.space^
 ||wqxnlujltqwmu.site^
 ||wqxvfzvqcqmcs.website^
 ||wqyabrptshcsb.website^
@@ -276571,6 +276597,7 @@
 ||xsvirldugvltc.net^
 ||xsvtzgislrwlj.site^
 ||xswayxfyi.com^
+||xswllmffbsyca.website^
 ||xswrjv.murad.com^
 ||xswvoonrbxj.com^
 ||xsxubdgmhxfxo.online^
@@ -277259,6 +277286,7 @@
 ||xzirtthocqpwgy.com^
 ||xzjqlg.marella.com^
 ||xzjsvcjq.cbdmall.com^
+||xzkhpowjz7wty329.cfd^
 ||xzknvo-cdn-settings.appsflyersdk.com^
 ||xzknvo-conversions.appsflyersdk.com^
 ||xzknvo-inapps.appsflyersdk.com^
@@ -279188,6 +279216,7 @@
 ||yrdsdifwwlicc.site^
 ||yrenlfmifhfgr.website^
 ||yrepmy.jochen-schweizer.de^
+||yrff9i7yubo5v9mkob51hjwvuhk.rest^
 ||yrflgsqpywsmh.website^
 ||yrfyazdbylynj.space^
 ||yrfyr.cpskinhealthpro.com^

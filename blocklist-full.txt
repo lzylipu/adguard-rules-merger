@@ -1,8 +1,8 @@
 ! 🛡️ AdGuard Home Merged DNS Blocklist
 ! Auto-merged by adguard-rules-merger v4 (local mode)
-! Updated: 2026-11-27 03:38:06 (UTC+8)
-! Sources: 16 blocklist + whitelist(47 custom)
-! Rules: 460,642 (DNS-only, domain-deduped)
+! Updated: 2026-12-25 22:59:37 (UTC+8)
+! Sources: 16 blocklist + whitelist(48 custom)
+! Rules: 460,672 (DNS-only, domain-deduped)
 ! Edition: Full (comprehensive, NO whitelist filtering)
 ! License: https://github.com/lzylipu/adguard-rules-merger
 ! ============================================================
@@ -37277,6 +37277,7 @@
 ||amylatedecesshoidens.cfd^
 ||amylo.site^
 ||amyloncarvy.cyou^
+||amylumauster.rest^
 ||amylynnandrews.xyz^
 ||amynx.com^
 ||amyrinamirayspa.cyou^
@@ -60463,6 +60464,7 @@
 ||bagldxdbg.shop^
 ||bagliaroutside.com^
 ||bagmarket.shop^
+||bagmenmusquaw.rest^
 ||bagmvd.mister-auto.be^
 ||bagnesvivax.shop^
 ||bagnfqmhhbkdt.online^
@@ -93919,6 +93921,7 @@
 ||copperquoin.digital^
 ||copperstills.net^
 ||coppingdabberspyrobi.cfd^
+||coppssomasloatuko.cfd^
 ||copraswhist.cfd^
 ||copredsaqwe.lovable.app^
 ||coprociacc.store^
@@ -94012,6 +94015,7 @@
 ||cordbraghare.com^
 ||cordclck.cc^
 ||cordeelsi.net^
+||corderstalons.cyou^
 ||cordglacier.com^
 ||cordialbail.com^
 ||cordinghology.info^
@@ -110824,6 +110828,7 @@
 ||dedihosting.com^
 ||dedogate.top^
 ||dedolawsh.com^
+||dedolingtow.com^
 ||dedsecstill.kl.com.ua^
 ||dedspac.ru^
 ||deducecrater.com^
@@ -116195,6 +116200,7 @@
 ||dkcadaku.com^
 ||dkcarxqotiviv.website^
 ||dkclxi.sitkagear.com^
+||dkcytgjitmlkd.space^
 ||dkdipktuh.com^
 ||dkdst.coopsleepgoods.com^
 ||dkeaf.labelland.com^
@@ -127188,6 +127194,7 @@
 ||ejroldixhjqnu.online^
 ||ejrpbbhoyg.com^
 ||ejrzeehyqboza.website^
+||ejsiwjlkalxgy.site^
 ||ejstbqfq52.data.adobedc.net^
 ||ejsxzsisfbvfm.online^
 ||ejtaxdjeidkrr.site^
@@ -143596,6 +143603,7 @@
 ||foalbasement.com^
 ||foallmilyplagiarists.info^
 ||foaltax.com^
+||foamierazotin.cfd^
 ||foamr.nl^
 ||foamtek.ca^
 ||foamyfood.com^
@@ -185634,6 +185642,7 @@
 ||ids-whatsapp.com^
 ||idsaled.de^
 ||idsdrakes.com^
+||idselenchiuploop.cyou^
 ||idsequoia.ai^
 ||idserwissp.lovable.app^
 ||idsfq.katespade.de^
@@ -202699,6 +202708,7 @@
 ||jzokkejmqrarb.top^
 ||jzoryfuq.com^
 ||jzoxch.menswearhouse.com^
+||jzpflrsdutrjn.com^
 ||jzprtb.1stdibs.com^
 ||jzpuhqbyixcsh.site^
 ||jzq915.playmobil.com^
@@ -253213,6 +253223,7 @@
 ||mobaviet.shop^
 ||mobbodiesimplication.com^
 ||mobclix.com^
+||mobclorzgxczo.site^
 ||mobday.com^
 ||mobdrovip.com^
 ||mobdxuycnrdfw.website^
@@ -255246,6 +255257,7 @@
 ||mountaincrestapartments.com^
 ||mountaindriftevolutiontechnologies.net^
 ||mountainebikeprices.com^
+||mountainmoon.me^
 ||mountainous-statement.com^
 ||mountainsubmerge.com^
 ||mountainwillow.pro^
@@ -259113,6 +259125,7 @@
 ||mzansi-casino.fr^
 ||mzansiai-za.sbs^
 ||mzansiai.top^
+||mzaprkzksjutg.site^
 ||mzb60mu3z7.com^
 ||mzbcdn.net^
 ||mzbdchylttylu.site^
@@ -266767,6 +266780,7 @@
 ||nrxecsik.com^
 ||nryb.com^
 ||nryfifdmpeotb.site^
+||nryohldubpu.in^
 ||nryqr.cn^
 ||nryrdmggbqsql.site^
 ||nrywfw6ikuvy8w.cyou^
@@ -279708,6 +279722,7 @@
 ||paniezukrainy.pl^
 ||panimi.fr^
 ||panini101.chickenkiller.com^
+||paniscamaroon.cfd^
 ||panisko.pl^
 ||panjabis.panjabihat.com^
 ||panjaks.planticrysa.xyz^
@@ -283970,6 +283985,7 @@
 ||pfs2.plsttrade.top^
 ||pfsense02-01.is-61194.teragence.net^
 ||pfsim.com^
+||pfstwurybcqnv.space^
 ||pfswpctsah.data.adobedc.net^
 ||pftgorw.shop^
 ||pftk.temu.com^
@@ -300657,6 +300673,7 @@
 ||qstmn.getevo.ai^
 ||qstorm.chickenkiller.com^
 ||qsuhkuafwefye.site^
+||qsuhnxxdlrcoq.space^
 ||qsukirwq.shop^
 ||qsuper.ecomms.qsuper.qld.gov.au^
 ||qsupohearn.lovable.app^
@@ -301931,6 +301948,7 @@
 ||qy4l27p9f.com^
 ||qyacwholjhdmt.space^
 ||qyalgyfsshg.com^
+||qyatbxovmbznu.website^
 ||qyatej.bocage.fr^
 ||qybewogqic.com^
 ||qybjkr.mlynoliwski.pl^
@@ -313267,6 +313285,7 @@
 ||ruimspaardelinge.net^
 ||ruinatethongs.cyou^
 ||ruinedtolerance.com^
+||ruinerthermes.rest^
 ||ruinousfury.com^
 ||ruinousmanipulation.com^
 ||ruinxycqpamgj.site^
@@ -390023,6 +390042,7 @@
 ||tdctwqxdymoej.online^
 ||tdcvf7ruis.data.adobedc.net^
 ||tddexpresslogistics.com^
+||tddkvvwklmstj.online^
 ||tddmp.com^
 ||tddsk.com^
 ||tdeaymhodqqgm.space^
@@ -390102,6 +390122,7 @@
 ||tdn.da-services.ch^
 ||tdnel.tend.com^
 ||tdnqgundzquge.website^
+||tdomsolixtscy.site^
 ||tdor-smetrics.td.com^
 ||tdosmagsmlpxp.com^
 ||tdoujinuu.org^
@@ -395727,6 +395748,7 @@
 ||tinnocknabla.cfd^
 ||tinnong.info^
 ||tinnong.xyz^
+||tinoeuihzkbup.website^
 ||tinor.zzz.com.ua^
 ||tinql.com^
 ||tinsukien2021vn.com^
@@ -416294,6 +416316,7 @@
 ||unugilpcyxoep.com^
 ||unultrareenter.com^
 ||unundguada.store^
+||unurnalgedo.click^
 ||unusedbevors.cfd^
 ||unuseia.shop^
 ||unusers.com^
@@ -420963,6 +420986,7 @@
 ||vcenygfcoyias.site^
 ||vcenyzahqf.data.adobedc.net^
 ||vceyszvjmm.data.adobedc.net^
+||vcfnuuwqrxtje.website^
 ||vcfqlfgziaoze.online^
 ||vcgaj.poseidn.com^
 ||vcgfucemisrzr.online^
@@ -430123,6 +430147,7 @@
 ||vthought.com^
 ||vthsl.samedelman.com^
 ||vtiiz.montanasilversmiths.com^
+||vtioolikfmbvb.online^
 ||vtipshop.today^
 ||vtiucjfiahqdz.space^
 ||vtjdhnbnalhas.space^
@@ -436802,6 +436827,7 @@
 ||whizzedargala.shop^
 ||whizzerrapiner.com^
 ||whizzunurned.cfd^
+||whjfhdbbilhaa.site^
 ||whjikki.s3.us-west-004.backblazeb2.com^
 ||whjl.curvevera.com^
 ||whjovd.biz^
@@ -440199,6 +440225,7 @@
 ||wqwln8trk.com^
 ||wqwoynnxgujac.online^
 ||wqwuidvvwakii.online^
+||wqxeevaetszmn.space^
 ||wqxnlujltqwmu.site^
 ||wqxvfzvqcqmcs.website^
 ||wqyabrptshcsb.website^
@@ -451331,6 +451358,7 @@
 ||xsw2525f447788e131469.cloudflareworkers.com^
 ||xsw4.com^
 ||xswayxfyi.com^
+||xswllmffbsyca.website^
 ||xswrjv.murad.com^
 ||xswvoonrbxj.com^
 ||xsxubdgmhxfxo.online^
@@ -452232,6 +452260,7 @@
 ||xzirtthocqpwgy.com^
 ||xzjqlg.marella.com^
 ||xzjsvcjq.cbdmall.com^
+||xzkhpowjz7wty329.cfd^
 ||xzkqduqxaavac.site^
 ||xzkumjdqj.com^
 ||xzliewk0jg.data.adobedc.net^
@@ -455054,6 +455083,7 @@
 ||yrenlfmifhfgr.website^
 ||yrepmy.jochen-schweizer.de^
 ||yresa.planticrysa.xyz^
+||yrff9i7yubo5v9mkob51hjwvuhk.rest^
 ||yrfidrpzpbw.com^
 ||yrflgsqpywsmh.website^
 ||yrfyazdbylynj.space^

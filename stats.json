@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-27 03:53:12 (UTC+8)",
+  "updated": "2026-12-25 22:59:37 (UTC+8)",
   "version": "4.0",
   "mode": "local",
   "standard": {
-    "total": 283053,
+    "total": 283052,
     "sources": {
       "GOODBYEADS-DNS": {
         "raw": 122005,
@@ -54,13 +54,13 @@
         "desc": "Yoyo 经典广告服务器"
       }
     },
-    "whitelist_removed": 4886
+    "whitelist_removed": 4887
   },
   "whitelist": {
-    "total": 8392,
-    "unique_domains": 7838,
+    "total": 8393,
+    "unique_domains": 7839,
     "upstream_sources": 4,
-    "custom_rules": 47
+    "custom_rules": 48
   },
   "full": {
     "total": 460672,

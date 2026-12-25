@@ -97,6 +97,7 @@ whitelist:
   - '||tianqi.2345.com^'
   - '||waptianqi.2345.com^'
   - '||epic.z74d.top^'
+  - '||in-addr.arpa^'  # 反向解析(PTR)：解除整段 in-addr.arpa 拦截，否则 AGH 无法识别局域网客户端名
   sources:
   - desc: GOODBYEADS 白名单
     name: GOODBYEADS-Allow
