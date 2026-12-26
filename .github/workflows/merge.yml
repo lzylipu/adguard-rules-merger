@@ -9,6 +9,7 @@ on:
       - sources.yaml
       - merge.py
       - tests/**
+      - .github/workflows/merge.yml
 
 permissions:
   contents: write
@@ -55,12 +56,13 @@ jobs:
           echo "FULL_COUNT=$FULL" >> "$GITHUB_ENV"
           echo "WHITE_COUNT=$WHITE" >> "$GITHUB_ENV"
 
-      - name: Commit stats
+      - name: Commit generated rules and stats
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add stats.json sources/
+          # main 与 Pages 都保留同一版最终规则，raw 订阅不会再拿到历史快照
+          git add stats.json sources/ blocklist.txt blocklist-full.txt whitelist.txt
 
           # 没有实际变化就跳过，避免空提交
           if git diff --cached --quiet; then
@@ -89,11 +91,15 @@ jobs:
           echo "failed to push after 3 attempts"
           exit 1
 
+      - name: Prepare Pages artifact
+        run: |
+          mkdir -p _site
+          cp blocklist.txt blocklist-full.txt whitelist.txt stats.json _site/
+
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./
+          publish_dir: ./_site
           publish_branch: gh-pages
           force_orphan: true
-          exclude_assets: ".github,merge.py,sources.yaml,__pycache__,.nojekyll"
