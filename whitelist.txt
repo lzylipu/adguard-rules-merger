@@ -1,8 +1,8 @@
 ! ✅ AdGuard Home Merged DNS Whitelist
 ! Auto-merged by adguard-rules-merger v4 (local mode)
-! Updated: 2026-12-25 22:59:37 (UTC+8)
+! Updated: 2026-12-26 23:44:20 (UTC+8)
 ! Sources: 4 upstream + 48 custom
-! Rules: 8,393 (DNS-only, deduped)
+! Rules: 8,430 (DNS-only, deduped)
 ! ============================================================
 @@||*-go.kelkoogroup.net^
 @@||*cdn.exponea.com^
@@ -548,6 +548,7 @@
 @@||aoeliverelease1-api.worldsedgelink.com^
 @@||aolcdn.com^*/beacon.min.js$domain=autoblog.com|dailyfinance.com
 @@||aomeitech.com^
+@@||aonetrk.com^
 @@||ap-southeast-2-storm.ubi.com^
 @@||ap.edge.kernel.org^
 @@||ap.spotify.com^
@@ -1763,6 +1764,7 @@
 @@||cli.speedtest.net^
 @@||click*.redbrain.com^
 @@||click*.taobao.com^
+@@||click-sap.sfmc-marketing.com^
 @@||click-tracking.klarna.net^
 @@||click-trk.com^
 @@||click.*.experian.com^
@@ -1792,6 +1794,7 @@
 @@||click.esky.com^
 @@||click.fidelityinvestments.com^
 @@||click.figma.com^
+@@||click.grammarly.com^
 @@||click.holidayinnclubemail.com^
 @@||click.icptrack.com^
 @@||click.instantink.hpsmart.com^
@@ -1814,6 +1817,7 @@
 @@||click.redditmail.com^
 @@||click.royalcaribbeanmarketing.com^
 @@||click.s.kohls.com^
+@@||click.sbisec.co.jp^
 @@||click.singoo.cc^
 @@||click.snapshat.com^
 @@||click.trackier.io^
@@ -1828,10 +1832,14 @@
 @@||clickfrauddefender.com^
 @@||clickiocdn.com^
 @@||clickpatrol.com^
+@@||clicks.asia-news.birkenstock.com^
 @@||clicks.aweber.com^
+@@||clicks.e-charleskeith.com^
+@@||clicks.mail.flixbus.com^
 @@||clicks.pipaffiliates.com^
 @@||clicks.trx-hub.com^
 @@||clicksbuster.com^
+@@||clicksemail.thefork.com^
 @@||clickserv.sitescout.com^
 @@||clickserve.dartsearch.net^
 @@||clicktale.net^
@@ -2860,6 +2868,7 @@
 @@||events.mapbox.com^
 @@||events.release.narrativ.com^
 @@||events.split.io^
+@@||everestengagement.com^
 @@||evernote.com^
 @@||evernote.com^$domain=pioclpoplcdbaefihamjohnefbikjilc
 @@||evernote.com^*/google-analytics-util.js
@@ -4113,11 +4122,14 @@
 @@||l.1mp.ru^
 @@||l.betrad.com^
 @@||l.clarity.ms^
+@@||l.e.jetstar.com^
 @@||l.facebook.com^
 @@||l.google.com^
+@@||l.instagram.com^
 @@||l.klarna.com^
 @@||l.lefigaro.fr^
 @@||l.neqty.net^
+@@||l.ouest-france.fr^
 @@||la.wikipedia.com^
 @@||labs.mysql.com^
 @@||lacoste.com^*/click-analytics.js$~third-party
@@ -4197,6 +4209,7 @@
 @@||link.email.stackcommerce.com^
 @@||link.epicgames.com^
 @@||link.freshmail.mx^
+@@||link.mail.dazn.com^
 @@||link.mobupps.com^
 @@||link.orders.kmart.com.au^
 @@||link.springer.com^
@@ -4217,6 +4230,7 @@
 @@||links.duckduckgo.com^
 @@||links.email.crunchbase.com^
 @@||links.iterable.com^
+@@||links.klook.com^
 @@||links.malwarebytes.com^
 @@||links.mkt*.net^
 @@||links.notifications.soundcloud.com^
@@ -4758,6 +4772,7 @@
 @@||mktoweb.com^
 @@||mktplassets-ssl.xbox.com^
 @@||mktplassets.xbox.com^
+@@||ml.urban-research.com^
 @@||ml.wikipedia.com^
 @@||mm-gta5-prod.ros.rockstargames.com^
 @@||mm-syringe.com^$domain=spin.com
@@ -5536,6 +5551,7 @@
 @@||posarprodcssservice.accesscontrol.windows.net^
 @@||posse-rdr2-prod.ros.rockstargames.com^
 @@||post.spmailtechno.com^
+@@||post.spmailtechnolo.com^
 @@||postaffiliatepro.com^
 @@||postfiles*.naver.net^$stealth=referrer
 @@||postsign.docusign.com^
@@ -6368,6 +6384,24 @@
 @@||split-evaluator.juno.ea.com^
 @@||spo-ring.msedge.net^
 @@||sponsor.ajay.app^
+@@||sponsored-ads.amazon.ae^
+@@||sponsored-ads.amazon.ca^
+@@||sponsored-ads.amazon.co.jp^
+@@||sponsored-ads.amazon.co.uk^
+@@||sponsored-ads.amazon.co.za^
+@@||sponsored-ads.amazon.com.au^
+@@||sponsored-ads.amazon.com.br^
+@@||sponsored-ads.amazon.com.mx^
+@@||sponsored-ads.amazon.com.tr^
+@@||sponsored-ads.amazon.com^
+@@||sponsored-ads.amazon.de^
+@@||sponsored-ads.amazon.eg^
+@@||sponsored-ads.amazon.es^
+@@||sponsored-ads.amazon.fr^
+@@||sponsored-ads.amazon.in^
+@@||sponsored-ads.amazon.it^
+@@||sponsored-ads.amazon.sa^
+@@||sponsored-ads.amazon.sg^
 @@||spoppe-b.azureedge.net^
 @@||spoprod-a.akamaihd.net^
 @@||sportpari.by^$stealth=ip
@@ -6782,6 +6816,7 @@
 @@||t.neory-tm.net^
 @@||t.nyaatracker.com^
 @@||t.paypal.com^
+@@||t.peatix.com^
 @@||t.scdn.co^
 @@||t.sidekickopen*.com^
 @@||t.ssl.ak.dynamic.tiles.virtualearth.net^
@@ -7241,6 +7276,7 @@
 @@||trc.taboolasyndication.com^$domain=bloomberg.com|breitbart.com|nme.com|slatev.com
 @@||trck.easy-m.de^
 @@||trck.fttrck.net^
+@@||trck.linkster.co^
 @@||trck.wargaming.net^
 @@||tripcentral.ca^$stealth=dpi
 @@||tripo-data.s*-accelerate.amazonaws.com^$stealth=3p-auth,domain=tripo3d.ai
@@ -7263,6 +7299,7 @@
 @@||trk.mg.aadvantageeshopping.com^
 @@||trk.musvccustom.net^
 @@||trk.nomadzdigital.com^
+@@||trk.novitadanonperdere.com^
 @@||trk.outbizz.com^
 @@||trk.rdrclp.com^
 @@||trk.specialized.com^
