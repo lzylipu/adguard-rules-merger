@@ -1,8 +1,8 @@
 ! 🛡️ AdGuard Home Merged DNS Blocklist
 ! Auto-merged by adguard-rules-merger v4 (local mode)
-! Updated: 2026-12-26 23:44:20 (UTC+8)
+! Updated: 2026-12-27 01:36:57 (UTC+8)
 ! Sources: 8 blocklist + whitelist(48 custom)
-! Rules: 305,019 (DNS-only, domain-deduped)
+! Rules: 305,045 (DNS-only, domain-deduped)
 ! Edition: Standard (recommended, whitelisted)
 ! License: https://github.com/lzylipu/adguard-rules-merger
 ! ============================================================
@@ -5247,6 +5247,7 @@
 ||6oozp2z9keti3yoxpw1.cfd^
 ||6opo.com^
 ||6ovgrmfz8y9voqzjg.vxti515h6fjnfcpbv.cyou^
+||6ovmh8t2ll7m9bk.rest^
 ||6ovzwbq4o.com^
 ||6oyp8fdhex.com^
 ||6p2g1kk03.com^
@@ -5642,6 +5643,7 @@
 ||7dnifutbol.bg^
 ||7dqjgdk.com^
 ||7dyw.com^
+||7e5f5c9pi5y7jo74hz158lil5m.cfd^
 ||7e7cc674a2.befd86368b.com^
 ||7e84b34fea.com^
 ||7e8bf019d5.com^
@@ -42420,6 +42422,7 @@
 ||bilinkexchang.com^
 ||bilinnoisome.cyou^
 ||bilinwongsky.cfd^
+||bilkingdammars.cyou^
 ||bill.de^
 ||billardpros.com^
 ||billardsportshop.com^
@@ -55561,6 +55564,7 @@
 ||cloudybarn.com^
 ||cloudylemon.pro^
 ||cloudylinen.biz^
+||cloudypasta.info^
 ||cloudysoil.com^
 ||cloureddueller.cfd^
 ||cloutyflappet.cyou^
@@ -55980,6 +55984,7 @@
 ||cnchax.com^
 ||cnckitmill.com^
 ||cncmachinistrecruiter.com^
+||cncnifgxmcxao.online^
 ||cncpt-central.com^
 ||cncpt.dk^
 ||cncptx.com^
@@ -75584,6 +75589,7 @@
 ||dluzwbsoopgze.space^
 ||dlvakopvbuiwi.website^
 ||dlvqttjsamdol.online^
+||dlvrbewxwyrjh.site^
 ||dlvrg.myrocky.ca^
 ||dlvtovzizpsie.online^
 ||dlweij.coffrefortplus.com^
@@ -98143,6 +98149,7 @@
 ||gavvbpldinaht.space^
 ||gavvia.com^
 ||gawayez.e-postserv.com^
+||gawcqjycltumz.space^
 ||gawhybnoc.firebaseapp.com^
 ||gawkiestwilly.qpon^
 ||gawlertrailerhire.com.au^
@@ -103328,6 +103335,7 @@
 ||goxuptilts.cyou^
 ||goya.rutube.ru^
 ||goyanaspudderseckel.cyou^
+||goyjjnlhfydpn.online^
 ||goylecalmy.com^
 ||gozdf.doctordutch.co^
 ||gozncj.stealthangelsurvival.com^
@@ -103646,6 +103654,7 @@
 ||grandz-fr.fr^
 ||grandzbet-fr.fr^
 ||grandzbets.fr^
+||grandzebra.me^
 ||granestweagill.cyou^
 ||granetmanurersirens.cfd^
 ||granfondosanbenedettodeltronto.it^
@@ -112009,6 +112018,7 @@
 ||halocolor.com^
 ||halodzwonek.pl^
 ||halogennetwork.com^
+||halokpgfdwjnb.website^
 ||halooffers.com^
 ||halopozyczka.pl^
 ||haloscan.com^$third-party
@@ -118482,6 +118492,7 @@
 ||ice-media.ru^
 ||icealertmap.com^
 ||icebesteck.com^
+||icebinder.com^
 ||icebns.com^
 ||icebonepettotamarin.cfd^
 ||icebreaker-france.fr^
@@ -119317,6 +119328,7 @@
 ||ihixmyzlqb.com^
 ||ihjju.petalswellness.com^
 ||ihlfikzmbeyob.space^
+||ihmbludniucay.website^
 ||ihmmmcoobnhxj.website^
 ||ihmonitor.luckincoffee.us^
 ||ihnbqe.shane.co.jp^
@@ -126226,6 +126238,7 @@
 ||jbcihoawsbpmq.site^
 ||jbcotssmdjetb.site^
 ||jbddm.broadwayintucson.com^
+||jbdknfrwhynnl.website^
 ||jbdtnnoeozuek.website^
 ||jbe6aa2e.eulerian.io^
 ||jbejv.katieloxton.com^
@@ -127056,6 +127069,7 @@
 ||jhjlzi-inapps.appsflyersdk.com^
 ||jhjlzi-launches.appsflyersdk.com^
 ||jhjlzi-register.appsflyersdk.com^
+||jhjsufrmhpqyh.space^
 ||jhkfd.com^
 ||jhkgzbupzluiz.online^
 ||jhkjl.top^
@@ -129959,6 +129973,7 @@
 ||kagxyvk.com^
 ||kahblkqxbjscd.website^
 ||kahdz.carechanges.com^
+||kahedvnialqdb.space^
 ||kahenyptedkzt.website^
 ||kahfads.com^
 ||kahlade.com^
@@ -132558,6 +132573,7 @@
 ||knjybs.luminis-films.com^
 ||knk17hyeer4qrup2gk98hikx.cfd^
 ||knkmal-launches.appsflyersdk.com^
+||knkmrytbzcboo.site^
 ||knknoqpaxluaa.online^
 ||knkpublishingsoftware.com^
 ||knkqjmjyxzev.info^
@@ -132648,6 +132664,7 @@
 ||kntr.ir^
 ||kntuknifvkfmw.space^
 ||kntxy.com^
+||knubletbabbievimen.cyou^
 ||knucklemonthsedifice.com^
 ||knucqgzjrzyxs.online^
 ||knudsendemoses.shop^
@@ -135226,6 +135243,7 @@
 ||lasesaboon.com^
 ||lashesduo.com^
 ||lashinssargo.qpon^
+||lashparlor.com^
 ||lashwithoutweather.com^
 ||lasicka.chranimeprirodu.cz^
 ||lasicka.hnutiduha.cz^
@@ -171529,6 +171547,7 @@
 ||mytictac.com^
 ||mytilene.fr^
 ||mytizer.com^
+||mytnshqoebesv.site^
 ||mytop-in.net^
 ||mytop.live.vkvideo.ru^
 ||mytopf.com^
@@ -172678,6 +172697,7 @@
 ||ncnew.space^
 ||ncnqvqyekbvno.site^
 ||ncnwmwomz.com^
+||ncoejgexrebkk.online^
 ||ncom.dk^
 ||ncp7ls-cdn-settings.appsflyersdk.com^
 ||ncp7ls-launches.appsflyersdk.com^
@@ -199045,6 +199065,7 @@
 ||redresspuddleprocedure.com^
 ||redressscarcygliomas.cfd^
 ||redretarget.com^
+||redriedhelpedaculei.cyou^
 ||redrokk.com^
 ||redrotou.net^
 ||redsea.meetz.pw^
@@ -203904,6 +203925,7 @@
 ||rtmscl.com^
 ||rtmtuclivckwu.site^
 ||rtmugo.deindeal.ch^
+||rtmwaiihmnwfz.space^
 ||rtmyrhdfbzsmk.com^
 ||rtn.citizenshipconclave.com^
 ||rtnews.pro^
@@ -277483,6 +277505,7 @@
 ||tzw75n-launches.appsflyersdk.com^
 ||tzwuxckycugtl.website^
 ||tzwzos.garminstore.com.br^
+||tzyuigwzjyppo.online^
 ||tzzbmy.gmobb.jp^
 ||tzzdo.tiffanylightingdirect.co.uk^
 ||tzzgrh.precisionski.fr^
@@ -298151,6 +298174,7 @@
 ||xpertmarket.com^
 ||xpffdxzsaqfhs.website^
 ||xpfpctnclgruq.online^
+||xpfyqocefdcar.site^
 ||xpfyrn.pivoteka.cz^
 ||xpglvruebmgj.com^
 ||xpgqx.teds.com.au^
@@ -299035,6 +299059,7 @@
 ||xylitesmash.com^
 ||xylitesnoga.cyou^
 ||xyllbx.icu^
+||xylnemukugeim.online^
 ||xylomasbemiredcuppin.cfd^
 ||xylonicwowser.shop^
 ||xylophone37.com^
@@ -303650,6 +303675,7 @@
 ||zmk852tp7.com^
 ||zmkevvbrymylo.top^
 ||zmkpximmigltq.website^
+||zmkxrwxeykfgb.website^
 ||zml-apm-prd.dbv4.noncd.db.de^
 ||zmljotlmpycwm.online^
 ||zmlntc.green-acres.es^

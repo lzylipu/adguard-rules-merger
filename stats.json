@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-26 23:44:20 (UTC+8)",
+  "updated": "2026-12-27 01:36:57 (UTC+8)",
   "version": "4.0",
   "mode": "local",
   "standard": {
-    "total": 305019,
+    "total": 305045,
     "sources": {
       "GOODBYEADS-DNS": {
         "raw": 122005,
@@ -30,9 +30,9 @@
         "desc": "HaGeZi 仿冒钓鱼域名"
       },
       "AdGuard-DNS-filter": {
-        "raw": 209093,
-        "dns_ok": 208960,
-        "new": 208761,
+        "raw": 209119,
+        "dns_ok": 208986,
+        "new": 208787,
         "desc": "AdGuard 官方DNS过滤器，17.9万规则 🛡️"
       },
       "halflife-ad-pc": {
@@ -42,9 +42,9 @@
         "desc": "halflife 国内桌面端(含乘风视频广告) 🇨🇳"
       },
       "EasyPrivacy": {
-        "raw": 57230,
-        "dns_ok": 52854,
-        "new": 47877,
+        "raw": 57232,
+        "dns_ok": 52856,
+        "new": 47879,
         "desc": "EasyList 隐私追踪"
       },
       "Yoyo": {
@@ -63,7 +63,7 @@
     "custom_rules": 48
   },
   "full": {
-    "total": 496658,
+    "total": 496670,
     "sources": {
       "Hagezi-Pro": {
         "raw": 241370,
@@ -78,9 +78,9 @@
         "desc": "217heidai DNS规则合并（纯域名）"
       },
       "OISD-Small": {
-        "raw": 69976,
-        "dns_ok": 69976,
-        "new": 69976,
+        "raw": 69969,
+        "dns_ok": 69969,
+        "new": 69969,
         "desc": "OISD Small - Block.Don't break. 社区轻量推荐"
       },
       "1Hosts-Lite": {

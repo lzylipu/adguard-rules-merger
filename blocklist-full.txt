@@ -1,8 +1,8 @@
 ! 🛡️ AdGuard Home Merged DNS Blocklist
 ! Auto-merged by adguard-rules-merger v4 (local mode)
-! Updated: 2026-12-26 23:44:20 (UTC+8)
+! Updated: 2026-12-27 01:36:57 (UTC+8)
 ! Sources: 16 blocklist + whitelist(48 custom)
-! Rules: 496,658 (DNS-only, domain-deduped)
+! Rules: 496,670 (DNS-only, domain-deduped)
 ! Edition: Full (comprehensive, NO whitelist filtering)
 ! License: https://github.com/lzylipu/adguard-rules-merger
 ! ============================================================
@@ -11621,6 +11621,7 @@
 ||6onve.com^
 ||6oozp2z9keti3yoxpw1.cfd^
 ||6opo.com^
+||6ovmh8t2ll7m9bk.rest^
 ||6ovzwbq4o.com^
 ||6ox.de^
 ||6oyp8fdhex.com^
@@ -12337,6 +12338,7 @@
 ||7dyw.com^
 ||7dzt0xnemh.data.adobedc.net^
 ||7e37624de93.johncornell.com^
+||7e5f5c9pi5y7jo74hz158lil5m.cfd^
 ||7e7cc674a2.befd86368b.com^
 ||7e84b34fea.com^
 ||7e8bf019d5.com^
@@ -127683,6 +127685,7 @@
 ||dlvakopvbuiwi.website^
 ||dlvjefwccm.data.adobedc.net^
 ||dlvqttjsamdol.online^
+||dlvrbewxwyrjh.site^
 ||dlvrg.myrocky.ca^
 ||dlvtovzizpsie.online^
 ||dlweazdw.processonline.online^
@@ -178958,6 +178961,7 @@
 ||goya.world^
 ||goyanaspudderseckel.cyou^
 ||goyi.workers.dev^
+||goyjjnlhfydpn.online^
 ||goylecalmy.com^
 ||gozdf.doctordutch.co^
 ||gozendata.com^
@@ -179465,6 +179469,7 @@
 ||grandzbets.fr^
 ||grandzcasino1.fr^
 ||grandzcasinosfrance.fr^
+||grandzebra.me^
 ||grandzfr.fr^
 ||granestweagill.cyou^
 ||granetmanurersirens.cfd^
@@ -190701,6 +190706,7 @@
 ||haloflywheel-click.pages.dev^
 ||halogennetwork.com^
 ||halogrowde.health-insight.net^
+||halokpgfdwjnb.website^
 ||halooffers.com^
 ||halopaper.cn^
 ||halopet.cn^
@@ -202812,6 +202818,7 @@
 ||ihixmyzlqb.com^
 ||ihjju.petalswellness.com^
 ||ihlfikzmbeyob.space^
+||ihmbludniucay.website^
 ||ihmmmcoobnhxj.website^
 ||ihmnnz.flo.com.tr^
 ||ihmoflzxkbyrl.space^
@@ -221132,6 +221139,7 @@
 ||kaharmonie.nl^
 ||kahblkqxbjscd.website^
 ||kahdz.carechanges.com^
+||kahedvnialqdb.space^
 ||kahenyptedkzt.website^
 ||kahfads.com^
 ||kahlade.com^
@@ -225528,6 +225536,7 @@
 ||kntr.ir^
 ||kntuknifvkfmw.space^
 ||kntxy.com^
+||knubletbabbievimen.cyou^
 ||knucklegourmet.com^
 ||knucklemonthsedifice.com^
 ||knucqgzjrzyxs.online^
@@ -282765,6 +282774,7 @@
 ||mytilene.fr^
 ||mytimerpro.com^
 ||mytizer.com^
+||mytnshqoebesv.site^
 ||mytochka.ru^
 ||mytop-in.net^
 ||mytop.live.vkvideo.ru^
@@ -340381,6 +340391,7 @@
 ||rtmscl.com^
 ||rtmtuclivckwu.site^
 ||rtmugo.deindeal.ch^
+||rtmwaiihmnwfz.space^
 ||rtmyrhdfbzsmk.com^
 ||rtn.citizenshipconclave.com^
 ||rtnews.pro^
@@ -494687,6 +494698,7 @@
 ||zmkevvbrymylo.top^
 ||zmkpximmigltq.website^
 ||zmkqvha.top^
+||zmkxrwxeykfgb.website^
 ||zml-apm-prd.dbv4.noncd.db.de^
 ||zmljotlmpycwm.online^
 ||zmlntc.green-acres.es^
