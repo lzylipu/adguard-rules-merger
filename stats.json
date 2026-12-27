@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-27 08:32:39 (UTC+8)",
+  "updated": "2026-12-27 16:37:22 (UTC+8)",
   "version": "4.0",
   "mode": "local",
   "standard": {
-    "total": 305201,
+    "total": 302228,
     "sources": {
       "GOODBYEADS-DNS": {
         "raw": 122005,
@@ -12,27 +12,27 @@
         "desc": "GOODBYEADS DNS去广告中文优先 🇨🇳"
       },
       "Hagezi-Light": {
-        "raw": 104016,
-        "dns_ok": 104016,
-        "new": 104016,
+        "raw": 100919,
+        "dns_ok": 100919,
+        "new": 100919,
         "desc": "HaGeZi 广告+追踪精简版"
       },
       "Hagezi-DOH": {
-        "raw": 3574,
-        "dns_ok": 3574,
-        "new": 3574,
+        "raw": 3572,
+        "dns_ok": 3572,
+        "new": 3572,
         "desc": "HaGeZi DoH绕过"
       },
       "Hagezi-Fake": {
-        "raw": 9665,
-        "dns_ok": 9665,
-        "new": 9665,
+        "raw": 9675,
+        "dns_ok": 9675,
+        "new": 9675,
         "desc": "HaGeZi 仿冒钓鱼域名"
       },
       "AdGuard-DNS-filter": {
-        "raw": 209257,
-        "dns_ok": 209124,
-        "new": 208925,
+        "raw": 209391,
+        "dns_ok": 209258,
+        "new": 209059,
         "desc": "AdGuard 官方DNS过滤器，17.9万规则 🛡️"
       },
       "halflife-ad-pc": {
@@ -42,9 +42,9 @@
         "desc": "halflife 国内桌面端(含乘风视频广告) 🇨🇳"
       },
       "EasyPrivacy": {
-        "raw": 57236,
-        "dns_ok": 52860,
-        "new": 47883,
+        "raw": 57248,
+        "dns_ok": 52864,
+        "new": 47887,
         "desc": "EasyList 隐私追踪"
       },
       "Yoyo": {
@@ -54,7 +54,7 @@
         "desc": "Yoyo 经典广告服务器"
       }
     },
-    "whitelist_removed": 4874
+    "whitelist_removed": 4876
   },
   "whitelist": {
     "total": 8441,
@@ -63,12 +63,12 @@
     "custom_rules": 48
   },
   "full": {
-    "total": 493090,
+    "total": 491053,
     "sources": {
       "Hagezi-Pro": {
-        "raw": 241487,
-        "dns_ok": 241487,
-        "new": 241487,
+        "raw": 239343,
+        "dns_ok": 239343,
+        "new": 239343,
         "desc": "HaGeZi 全覆盖专业版"
       },
       "217heidai-DNS": {
@@ -78,9 +78,9 @@
         "desc": "217heidai DNS规则合并（纯域名）"
       },
       "OISD-Small": {
-        "raw": 70097,
-        "dns_ok": 70097,
-        "new": 70097,
+        "raw": 70086,
+        "dns_ok": 70086,
+        "new": 70086,
         "desc": "OISD Small - Block.Don't break. 社区轻量推荐"
       },
       "1Hosts-Lite": {
