@@ -1,8 +1,8 @@
 ! ✅ AdGuard Home Merged DNS Whitelist
 ! Auto-merged by adguard-rules-merger v4 (local mode)
-! Updated: 2026-12-27 01:36:57 (UTC+8)
+! Updated: 2026-12-27 08:32:39 (UTC+8)
 ! Sources: 4 upstream + 48 custom
-! Rules: 8,430 (DNS-only, deduped)
+! Rules: 8,441 (DNS-only, deduped)
 ! ============================================================
 @@||*-go.kelkoogroup.net^
 @@||*cdn.exponea.com^
@@ -1747,6 +1747,7 @@
 @@||ck.hdm3.in^
 @@||cl*.exct.net^
 @@||cl.adosiz.net^
+@@||cl.rakuten-bank.co.jp^
 @@||clan.akamai.steamstatic.com^
 @@||clan.fastly.steamstatic.com^
 @@||clan.steamstatic.com^
@@ -1835,6 +1836,7 @@
 @@||clicks.asia-news.birkenstock.com^
 @@||clicks.aweber.com^
 @@||clicks.e-charleskeith.com^
+@@||clicks.emails.n26.com^
 @@||clicks.mail.flixbus.com^
 @@||clicks.pipaffiliates.com^
 @@||clicks.trx-hub.com^
@@ -2996,6 +2998,7 @@
 @@||feliz.data.tm-awx.com^$domain=cheshire-live.co.uk
 @@||feliz.data.tm-awx.com^$domain=football.london
 @@||fellowship.services.gearboxsoftware.com^
+@@||fes.rakuten-bank.co.jp^
 @@||fetch.jdcdn.org^
 @@||fff.com.vn^
 @@||ffmpeg.org^
@@ -4207,6 +4210,7 @@
 @@||link.dana.id^
 @@||link.digitaladvisor.dk^
 @@||link.email.stackcommerce.com^
+@@||link.emails.povo.jp^
 @@||link.epicgames.com^
 @@||link.freshmail.mx^
 @@||link.mail.dazn.com^
@@ -5761,12 +5765,14 @@
 @@||r*.rs6.net^
 @@||r.akipam.com^
 @@||r.audible.de^
+@@||r.email.myghs.com^
 @@||r.jakuli.com^
 @@||r.lafamo.com^
 @@||r.linksprf.com^
 @@||r.msftstatic.com^
 @@||r.niwepa.com^
 @@||r.powuta.com^
+@@||r.rakuten.co.jp^
 @@||r.razer.com^
 @@||r.srvtrck.com^
 @@||r11.o.lencr.org^
@@ -6262,6 +6268,7 @@
 @@||smoot.apple.com^
 @@||smotrim.ru^$stealth=referrer
 @@||smp-device-content.apple.com^
+@@||smp.ne.jp^
 @@||smrtlnk.com^
 @@||smushcdn.com^*/1.gif$domain=retrounlim.com
 @@||snahp.it^
@@ -6626,6 +6633,7 @@
 @@||stgeorge.com.au.ssl.sc.omtrdc.net^
 @@||stgeorge.com.au^
 @@||stitcher.acast.com^
+@@||stn.mb.softbank.jp^
 @@||stockservice.vimeo.com^
 @@||storage-asset.msi.com^
 @@||storage-upload.googleapis.com^
@@ -7421,6 +7429,7 @@
 @@||ul.to^
 @@||ulink.adjust.com^
 @@||uma.media^$stealth=referrer
+@@||ums.jejuair.net^
 @@||unchecky.com^
 @@||unicode.org^$content
 @@||unicons.iconscout.com^
@@ -7485,6 +7494,8 @@
 @@||uraniumhexafluori.de^
 @@||urbackup.atlassian.net^
 @@||ureca.samsungapps.com^
+@@||url*.adress.love^
+@@||url*.mail.anthropic.com^
 @@||us-as.gr-cdn.com^
 @@||us-auth2.samsungosp.com^
 @@||us-east-1-pachinko-realtime-2.wbagora.com^

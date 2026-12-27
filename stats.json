@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-27 01:36:57 (UTC+8)",
+  "updated": "2026-12-27 08:32:39 (UTC+8)",
   "version": "4.0",
   "mode": "local",
   "standard": {
-    "total": 305045,
+    "total": 305201,
     "sources": {
       "GOODBYEADS-DNS": {
         "raw": 122005,
@@ -12,9 +12,9 @@
         "desc": "GOODBYEADS DNS去广告中文优先 🇨🇳"
       },
       "Hagezi-Light": {
-        "raw": 104001,
-        "dns_ok": 104001,
-        "new": 104001,
+        "raw": 104016,
+        "dns_ok": 104016,
+        "new": 104016,
         "desc": "HaGeZi 广告+追踪精简版"
       },
       "Hagezi-DOH": {
@@ -24,15 +24,15 @@
         "desc": "HaGeZi DoH绕过"
       },
       "Hagezi-Fake": {
-        "raw": 9664,
-        "dns_ok": 9664,
-        "new": 9664,
+        "raw": 9665,
+        "dns_ok": 9665,
+        "new": 9665,
         "desc": "HaGeZi 仿冒钓鱼域名"
       },
       "AdGuard-DNS-filter": {
-        "raw": 209119,
-        "dns_ok": 208986,
-        "new": 208787,
+        "raw": 209257,
+        "dns_ok": 209124,
+        "new": 208925,
         "desc": "AdGuard 官方DNS过滤器，17.9万规则 🛡️"
       },
       "halflife-ad-pc": {
@@ -42,9 +42,9 @@
         "desc": "halflife 国内桌面端(含乘风视频广告) 🇨🇳"
       },
       "EasyPrivacy": {
-        "raw": 57232,
-        "dns_ok": 52856,
-        "new": 47879,
+        "raw": 57236,
+        "dns_ok": 52860,
+        "new": 47883,
         "desc": "EasyList 隐私追踪"
       },
       "Yoyo": {
@@ -54,21 +54,21 @@
         "desc": "Yoyo 经典广告服务器"
       }
     },
-    "whitelist_removed": 4873
+    "whitelist_removed": 4874
   },
   "whitelist": {
-    "total": 8430,
-    "unique_domains": 7876,
+    "total": 8441,
+    "unique_domains": 7887,
     "upstream_sources": 4,
     "custom_rules": 48
   },
   "full": {
-    "total": 496670,
+    "total": 493090,
     "sources": {
       "Hagezi-Pro": {
-        "raw": 241370,
-        "dns_ok": 241370,
-        "new": 241370,
+        "raw": 241487,
+        "dns_ok": 241487,
+        "new": 241487,
         "desc": "HaGeZi 全覆盖专业版"
       },
       "217heidai-DNS": {
@@ -78,9 +78,9 @@
         "desc": "217heidai DNS规则合并（纯域名）"
       },
       "OISD-Small": {
-        "raw": 69969,
-        "dns_ok": 69969,
-        "new": 69969,
+        "raw": 70097,
+        "dns_ok": 70097,
+        "new": 70097,
         "desc": "OISD Small - Block.Don't break. 社区轻量推荐"
       },
       "1Hosts-Lite": {
@@ -102,9 +102,9 @@
         "desc": "Notracking 反追踪反广告 hosts（50万规则）"
       },
       "StevenBlack": {
-        "raw": 91988,
-        "dns_ok": 91619,
-        "new": 91619,
+        "raw": 86062,
+        "dns_ok": 85693,
+        "new": 85693,
         "desc": "StevenBlack hosts 全球广告+追踪+恶意统一 hosts"
       },
       "hostsVN": {
