@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612280928
+! Version: 202612282201
 ! Title: EasyPrivacy
-! Last modified: 28 Dec 2026 09:28 UTC
+! Last modified: 28 Dec 2026 22:01 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 8e05b82cffb230c1ae32f2655c4f01d603bf4567
+! Commit: 6ed41a8f4201b8aef01273e35578e4291d0f92a6
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7251,6 +7251,8 @@ omni.soundestlink.com$image
 ||captivatingpanorama.com^
 ||captivatingperformance.com^
 ||carbongarden.net^
+||carcheetah.com^
+||carconqueror.com^
 ||cardcoyote.com^
 ||cardmanor.com^
 ||cardmethod.com^
@@ -7943,6 +7945,7 @@ omni.soundestlink.com$image
 ||geckohost.net^
 ||geekactive.com^
 ||geekbackyard.com^
+||geekexcess.com^
 ||gemlithium.com^
 ||gemorganic.com^
 ||generalprose.com^
@@ -8327,6 +8330,7 @@ omni.soundestlink.com$image
 ||longingtrees.com^
 ||longloops.com^
 ||looprecycled.com^
+||loopsknitting.com^
 ||loosecase.com^
 ||looseloaf.com^
 ||looseunits.com^
@@ -8657,6 +8661,7 @@ omni.soundestlink.com$image
 ||owlthegoodies.com^
 ||owltin.com^
 ||oxygenfuse.com^
+||packetgarden.com^
 ||paidjourneys.com^
 ||pailcrime.com^
 ||pailpatch.com^
@@ -8746,6 +8751,7 @@ omni.soundestlink.com$image
 ||pluckypocket.com^
 ||pluckyzone.com^
 ||pluggedlabs.com^
+||pluginsforyou.com^
 ||pluxpdzouwubj.space^
 ||pocketfaucet.com^
 ||podname.com^
@@ -8798,6 +8804,7 @@ omni.soundestlink.com$image
 ||pricklypollution.com^
 ||prideproms.com^
 ||princessbeak.com^
+||printasylum.com^
 ||pristinecanyon.com^
 ||pristinegale.com^
 ||privyrecords.com^
@@ -8838,6 +8845,7 @@ omni.soundestlink.com$image
 ||puppetcorp.com^
 ||puppiesart.com^
 ||purebloom.net^
+||puritytowers.com^
 ||purposepipe.com^
 ||pursuitwomen.com^
 ||q20jqurls0y7gk8.info^
@@ -9290,6 +9298,7 @@ omni.soundestlink.com$image
 ||specialtypin.com^
 ||speciesjewelry.com^
 ||spectacularstamp.com^
+||speedhelper.com^
 ||speedmethod.com^
 ||speedysteaks.com^
 ||spellingthoughts.com^
@@ -9448,6 +9457,7 @@ omni.soundestlink.com$image
 ||supportwaves.com^
 ||surfacesmedia.com^
 ||surfform.com^
+||surfingfor.com^
 ||surftogether.net^
 ||sushivolant.com^
 ||sustaindenim.com^
@@ -9706,6 +9716,7 @@ omni.soundestlink.com$image
 ||verybark.com^
 ||verybinary.com^
 ||verybouncy.com^
+||vesselposition.com^
 ||vibrantcelebration.com^
 ||vibrantgale.com^
 ||vibranthaven.com^
