@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-29 06:17:52 (UTC+8)",
+  "updated": "2026-12-29 17:23:25 (UTC+8)",
   "version": "4.0",
   "mode": "local",
   "standard": {
-    "total": 305225,
+    "total": 305443,
     "sources": {
       "GOODBYEADS-DNS": {
         "raw": 122005,
@@ -12,9 +12,9 @@
         "desc": "GOODBYEADS DNS去广告中文优先 🇨🇳"
       },
       "Hagezi-Light": {
-        "raw": 101123,
-        "dns_ok": 101123,
-        "new": 101123,
+        "raw": 101091,
+        "dns_ok": 101091,
+        "new": 101091,
         "desc": "HaGeZi 广告+追踪精简版"
       },
       "Hagezi-DOH": {
@@ -24,15 +24,15 @@
         "desc": "HaGeZi DoH绕过"
       },
       "Hagezi-Fake": {
-        "raw": 9675,
-        "dns_ok": 9675,
-        "new": 9675,
+        "raw": 9673,
+        "dns_ok": 9673,
+        "new": 9673,
         "desc": "HaGeZi 仿冒钓鱼域名"
       },
       "AdGuard-DNS-filter": {
-        "raw": 212055,
-        "dns_ok": 211922,
-        "new": 211723,
+        "raw": 212215,
+        "dns_ok": 212082,
+        "new": 211883,
         "desc": "AdGuard 官方DNS过滤器，17.9万规则 🛡️"
       },
       "halflife-ad-pc": {
@@ -42,9 +42,9 @@
         "desc": "halflife 国内桌面端(含乘风视频广告) 🇨🇳"
       },
       "EasyPrivacy": {
-        "raw": 57275,
-        "dns_ok": 52891,
-        "new": 47913,
+        "raw": 57277,
+        "dns_ok": 52893,
+        "new": 47915,
         "desc": "EasyList 隐私追踪"
       },
       "Yoyo": {
@@ -54,7 +54,7 @@
         "desc": "Yoyo 经典广告服务器"
       }
     },
-    "whitelist_removed": 4892
+    "whitelist_removed": 4894
   },
   "whitelist": {
     "total": 8441,
@@ -63,12 +63,12 @@
     "custom_rules": 48
   },
   "full": {
-    "total": 494049,
+    "total": 493914,
     "sources": {
       "Hagezi-Pro": {
-        "raw": 241597,
-        "dns_ok": 241597,
-        "new": 241597,
+        "raw": 241830,
+        "dns_ok": 241830,
+        "new": 241830,
         "desc": "HaGeZi 全覆盖专业版"
       },
       "217heidai-DNS": {
@@ -78,9 +78,9 @@
         "desc": "217heidai DNS规则合并（纯域名）"
       },
       "OISD-Small": {
-        "raw": 70682,
-        "dns_ok": 70682,
-        "new": 70682,
+        "raw": 70895,
+        "dns_ok": 70895,
+        "new": 70895,
         "desc": "OISD Small - Block.Don't break. 社区轻量推荐"
       },
       "1Hosts-Lite": {
@@ -108,9 +108,9 @@
         "desc": "StevenBlack hosts 全球广告+追踪+恶意统一 hosts"
       },
       "hostsVN": {
-        "raw": 18657,
-        "dns_ok": 18657,
-        "new": 18657,
+        "raw": 17886,
+        "dns_ok": 17886,
+        "new": 17886,
         "desc": "hostsVN 越南/东亚广告+恶意软件 hosts"
       }
     },

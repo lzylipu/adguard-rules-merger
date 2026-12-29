@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612282201
+! Version: 202612290913
 ! Title: EasyPrivacy
-! Last modified: 28 Dec 2026 22:01 UTC
+! Last modified: 29 Dec 2026 09:13 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 6ed41a8f4201b8aef01273e35578e4291d0f92a6
+! Commit: 02989903bbc387194ce2c787a20c79a2fc5a813b
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -8725,6 +8725,7 @@ omni.soundestlink.com$image
 ||piquantpigs.com^
 ||piquantprice.com^
 ||piquantvortex.com^
+||piratekarma.com^
 ||pitmanmusic.com^
 ||pivotfresh.com^
 ||pixeledhub.com^
@@ -9558,6 +9559,7 @@ omni.soundestlink.com$image
 ||thomastorch.com^
 ||thoseshades.com^
 ||thoughtlessknot.com^
+||threeaxioms.com^
 ||threechurch.com^
 ||threetruck.com^
 ||thriftyguru.com^
