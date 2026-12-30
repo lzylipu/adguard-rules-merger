@@ -6,10 +6,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 29 Dec 2026 22:44 UTC
-! Version: 2026.1229.2244.57
+! Last modified: 30 Dec 2026 07:33 UTC
+! Version: 2026.1230.0733.26
 ! Syntax: AdBlock
-! Number of entries: 9691
+! Number of entries: 9686
 !
 ||trade-republic.acces-online.com^
 ||webtrader.aeratiqos.com^
@@ -997,7 +997,6 @@
 ||autoteileanton.de^
 ||autoteilefachmarkt.de^
 ||autoteileonlineshop.com^
-||autoteilepilotpluss.de^
 ||autoteilepreisvergleich.org^
 ||autotoolmaster24.com^
 ||autry-deutschland.de^
@@ -2778,7 +2777,6 @@
 ||elektricworld24.de^
 ||elektriker-hilfe.at^
 ||elektriker-hoffmeyer.de^
-||elektriker-koc.at^
 ||elektro-bau.com^
 ||elektro-bechtle.de^
 ||elektro-beuss.de^
@@ -3438,7 +3436,6 @@
 ||gamesmania.shop^
 ||gamespoolsgel.com^
 ||gamestopde.com^
-||gamestopland.com^
 ||gameverkauf.de^
 ||gamifo.com^
 ||gaming-experte-de.com^
@@ -3794,6 +3791,7 @@
 ||good-pills.com^
 ||good-whiskey.com^
 ||goodensolarenergylimited.com^
+||goodersatzteileshop.com^
 ||goodguanvs.click^
 ||goodideatrade.com^
 ||goodotisnop.click^
@@ -6026,7 +6024,6 @@
 ||moebelquelle.com^
 ||moebelstil.com^
 ||moebeluber.de^
-||moebelundgarten.com^
 ||moebelundzubehoer.com^
 ||moebelverlosung.de^
 ||moebelwunerland.de^
@@ -7037,7 +7034,6 @@
 ||premiumbrennholz.com^
 ||premiumedelnicetrachtenmo.shop^
 ||premiumfeuer.com^
-||premiumholzhandel.pl^
 ||presentpanda.de^
 ||preshop-online.com^
 ||presseausweis-beantragen.at^
@@ -7194,7 +7190,6 @@
 ||rabattstoves.de^
 ||rabattswix.de^
 ||rabattwerkzeuge.com^
-||rabattzelte.com^
 ||rabbce.com^
 ||rabbeatsvapes.com^
 ||rabbit-fitness.de^
@@ -7761,7 +7756,6 @@
 ||sevillafanshop.de^
 ||sfraldruko.at^
 ||sgaonkd.com^
-||sgelectrics24.com^
 ||sgtruffe.com^
 ||shaarks.com^
 ||shaktibharat.com^
@@ -8035,7 +8029,6 @@
 ||solixal.com^
 ||sollivanshop.com^
 ||solofa.de^
-||solovair.at^
 ||solovairbelgium.net^
 ||solovairbrasil.com^
 ||solovaircanada.net^
@@ -8866,10 +8859,12 @@
 ||trustmedz.com^
 ||trustonlinepharmacy.com^
 ||trustpharm.to^
+||trustpharmsonline.com^
 ||trustss.com^
 ||trustydealmarket.com^
 ||truuly.de^
 ||trxdynis.com^
+||trybal.net^
 ||tryglycogenplus.com^
 ||trypurisaki.com^
 ||trysolara.store^
