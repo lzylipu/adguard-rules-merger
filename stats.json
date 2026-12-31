@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-31 03:22:03 (UTC+8)",
+  "updated": "2026-12-31 09:36:46 (UTC+8)",
   "version": "4.0",
   "mode": "local",
   "standard": {
-    "total": 306369,
+    "total": 306464,
     "sources": {
       "GOODBYEADS-DNS": {
         "raw": 122005,
@@ -12,9 +12,9 @@
         "desc": "GOODBYEADS DNS去广告中文优先 🇨🇳"
       },
       "Hagezi-Light": {
-        "raw": 101850,
-        "dns_ok": 101850,
-        "new": 101850,
+        "raw": 101841,
+        "dns_ok": 101841,
+        "new": 101841,
         "desc": "HaGeZi 广告+追踪精简版"
       },
       "Hagezi-DOH": {
@@ -24,15 +24,15 @@
         "desc": "HaGeZi DoH绕过"
       },
       "Hagezi-Fake": {
-        "raw": 9677,
-        "dns_ok": 9677,
-        "new": 9677,
+        "raw": 9688,
+        "dns_ok": 9688,
+        "new": 9688,
         "desc": "HaGeZi 仿冒钓鱼域名"
       },
       "AdGuard-DNS-filter": {
-        "raw": 212810,
-        "dns_ok": 212677,
-        "new": 212478,
+        "raw": 212915,
+        "dns_ok": 212782,
+        "new": 212583,
         "desc": "AdGuard 官方DNS过滤器，17.9万规则 🛡️"
       },
       "halflife-ad-pc": {
@@ -42,9 +42,9 @@
         "desc": "halflife 国内桌面端(含乘风视频广告) 🇨🇳"
       },
       "EasyPrivacy": {
-        "raw": 57309,
-        "dns_ok": 52923,
-        "new": 47935,
+        "raw": 57313,
+        "dns_ok": 52927,
+        "new": 47939,
         "desc": "EasyList 隐私追踪"
       },
       "Yoyo": {
@@ -54,7 +54,7 @@
         "desc": "Yoyo 经典广告服务器"
       }
     },
-    "whitelist_removed": 4971
+    "whitelist_removed": 4972
   },
   "whitelist": {
     "total": 8441,
@@ -63,12 +63,12 @@
     "custom_rules": 48
   },
   "full": {
-    "total": 494928,
+    "total": 494900,
     "sources": {
       "Hagezi-Pro": {
-        "raw": 242279,
-        "dns_ok": 242279,
-        "new": 242279,
+        "raw": 242395,
+        "dns_ok": 242395,
+        "new": 242395,
         "desc": "HaGeZi 全覆盖专业版"
       },
       "217heidai-DNS": {
@@ -102,9 +102,9 @@
         "desc": "Notracking 反追踪反广告 hosts（50万规则）"
       },
       "StevenBlack": {
-        "raw": 85537,
-        "dns_ok": 85168,
-        "new": 85168,
+        "raw": 85374,
+        "dns_ok": 85005,
+        "new": 85005,
         "desc": "StevenBlack hosts 全球广告+追踪+恶意统一 hosts"
       },
       "hostsVN": {
