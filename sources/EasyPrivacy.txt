@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612310907
+! Version: 202612311933
 ! Title: EasyPrivacy
-! Last modified: 31 Dec 2026 09:07 UTC
+! Last modified: 31 Dec 2026 19:33 UTC
 ! Expires: 4 days (update frequency)
-! Commit: b2863b14600cc88d893446eef8b378233ff19a04
+! Commit: 5ed04a512c9675a4cd0f4fe03cd044303ff38240
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -6966,6 +6966,7 @@ omni.soundestlink.com$image
 ||antcarter.com^
 ||anxiousapples.com^
 ||apeorganics.com^
+||apextheme.com^
 ||applocus.com^
 ||applyless.com^
 ||appsecstudio.com^
@@ -7170,6 +7171,7 @@ omni.soundestlink.com$image
 ||borefee.com^
 ||boringberry.com^
 ||boringpirate.com^
+||botanicalray.com^
 ||bouncyproperty.com^
 ||boundarybusiness.com^
 ||boundlessargument.com^
@@ -7189,6 +7191,7 @@ omni.soundestlink.com$image
 ||breezybright.com^
 ||breezygrove.com^
 ||brewthing.com^
+||brewtropic.com^
 ||brianwould.com^
 ||brighttoe.com^
 ||briskedge.net^
@@ -7448,6 +7451,7 @@ omni.soundestlink.com$image
 ||couponbright.com^
 ||couponrail.com^
 ||courageousbaby.com^
+||coursecolors.com^
 ||coverlayer.com^
 ||cowbelltime.com^
 ||cowboyskid.com^
@@ -7903,6 +7907,7 @@ omni.soundestlink.com$image
 ||fourlevelsgame.com^
 ||fourpawsahead.com^
 ||foxlagoon.com^
+||foxstacks.net^
 ||frailfruit.com^
 ||framebanana.com^
 ||franksfloral.com^
@@ -7920,6 +7925,7 @@ omni.soundestlink.com$image
 ||friendlylook.com^
 ||friskyfever.com^
 ||frogator.com^
+||fromscratchmag.com^
 ||fronttoad.com^
 ||frozekitchen.com^
 ||frugalfiestas.com^
@@ -7980,6 +7986,7 @@ omni.soundestlink.com$image
 ||gistbecause.com^
 ||gitcrumbs.com^
 ||givevacation.com^
+||gladiatordab.com^
 ||gladysway.com^
 ||glamhawk.com^
 ||glasscoyote.com^
@@ -8255,6 +8262,7 @@ omni.soundestlink.com$image
 ||kartbarriersystem.com^
 ||keenquill.com^
 ||kernellife.com^
+||keyclubs.com^
 ||keymono.net^
 ||kidpowers.com^
 ||kidrobotgames.com^
@@ -9039,6 +9047,7 @@ omni.soundestlink.com$image
 ||rubymoonwinery.com^
 ||rubyswinehouse.com^
 ||ruralrobin.com^
+||rushkit.net^
 ||rusticfrench.com^
 ||rusticprice.com^
 ||ruthlessdegree.com^
@@ -9125,6 +9134,7 @@ omni.soundestlink.com$image
 ||secretspiders.com^
 ||secretturtle.com^
 ||securityannex.net^
+||seecoderun.com^
 ||seedscissors.com^
 ||seekingdreams.com^
 ||seekingquest.com^
@@ -9246,6 +9256,7 @@ omni.soundestlink.com$image
 ||slopesoap.com^
 ||smallershops.com^
 ||smartbuildnow.com^
+||smartlifecafe.com^
 ||smashquartz.com^
 ||smashshoe.com^
 ||smashsurprise.com^
@@ -9761,6 +9772,7 @@ omni.soundestlink.com$image
 ||viowrel.com^
 ||viralfoodie.net^
 ||virtualvincent.com^
+||visitthefix.com^
 ||vistacool.net^
 ||visualcommservices.com^
 ||vividcache.com^
@@ -56514,6 +56526,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||nikkei.com/.resources/tracking/
 ||nkis.nikkei.com/imp?
 ||note.com/api/v3/trackings/
+||nullpoantenna.com^$ping
 ||nvapi.nicovideo.jp/v1/bandit-machine/
 ||odsyms15.com/impression?
 ||oita-press.co.jp/js2020/analytics.js
