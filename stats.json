@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01 23:49:01 (UTC+8)",
+  "updated": "2027-01-02 03:44:00 (UTC+8)",
   "version": "4.0",
   "mode": "local",
   "standard": {
-    "total": 307185,
+    "total": 307079,
     "sources": {
       "GOODBYEADS-DNS": {
         "raw": 122005,
@@ -12,9 +12,9 @@
         "desc": "GOODBYEADS DNS去广告中文优先 🇨🇳"
       },
       "Hagezi-Light": {
-        "raw": 102147,
-        "dns_ok": 102147,
-        "new": 102147,
+        "raw": 101969,
+        "dns_ok": 101969,
+        "new": 101969,
         "desc": "HaGeZi 广告+追踪精简版"
       },
       "Hagezi-DOH": {
@@ -24,15 +24,15 @@
         "desc": "HaGeZi DoH绕过"
       },
       "Hagezi-Fake": {
-        "raw": 9677,
-        "dns_ok": 9677,
-        "new": 9677,
+        "raw": 9674,
+        "dns_ok": 9674,
+        "new": 9674,
         "desc": "HaGeZi 仿冒钓鱼域名"
       },
       "AdGuard-DNS-filter": {
-        "raw": 213545,
-        "dns_ok": 213412,
-        "new": 213213,
+        "raw": 213610,
+        "dns_ok": 213477,
+        "new": 213278,
         "desc": "AdGuard 官方DNS过滤器，17.9万规则 🛡️"
       },
       "halflife-ad-pc": {
@@ -42,9 +42,9 @@
         "desc": "halflife 国内桌面端(含乘风视频广告) 🇨🇳"
       },
       "EasyPrivacy": {
-        "raw": 57335,
-        "dns_ok": 52946,
-        "new": 47960,
+        "raw": 57340,
+        "dns_ok": 52951,
+        "new": 47965,
         "desc": "EasyList 隐私追踪"
       },
       "Yoyo": {
@@ -54,7 +54,7 @@
         "desc": "Yoyo 经典广告服务器"
       }
     },
-    "whitelist_removed": 4974
+    "whitelist_removed": 4973
   },
   "whitelist": {
     "total": 8441,
@@ -63,12 +63,12 @@
     "custom_rules": 48
   },
   "full": {
-    "total": 496616,
+    "total": 495938,
     "sources": {
       "Hagezi-Pro": {
-        "raw": 242633,
-        "dns_ok": 242633,
-        "new": 242633,
+        "raw": 241761,
+        "dns_ok": 241761,
+        "new": 241761,
         "desc": "HaGeZi 全覆盖专业版"
       },
       "217heidai-DNS": {
@@ -78,9 +78,9 @@
         "desc": "217heidai DNS规则合并（纯域名）"
       },
       "OISD-Small": {
-        "raw": 70780,
-        "dns_ok": 70780,
-        "new": 70780,
+        "raw": 70700,
+        "dns_ok": 70700,
+        "new": 70700,
         "desc": "OISD Small - Block.Don't break. 社区轻量推荐"
       },
       "1Hosts-Lite": {
