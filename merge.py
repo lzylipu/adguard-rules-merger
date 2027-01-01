@@ -30,12 +30,6 @@ BROWSER_ONLY_MODS = {
     "elemhide", "generichide", "jsinject", "extension",
 }
 
-# AG Home DNS 层支持的修饰符（这些保留）
-DNS_SUPPORTED_MODS = {
-    "third-party", "important", "badfilter", "domain",
-    "denyallow", "method", "header", "removeparam",
-}
-
 # 核心服务域名保护列表 - 这些域名即使出现在规则源中也不拦截
 CORE_DOMAINS = {
     "youtube.com", "www.youtube.com", "m.youtube.com",
