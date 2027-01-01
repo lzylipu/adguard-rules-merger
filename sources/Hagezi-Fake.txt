@@ -6,10 +6,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 31 Dec 2026 22:45 UTC
-! Version: 2026.1231.2245.01
+! Last modified: 01 Jan 2027 07:35 UTC
+! Version: 2027.0101.0735.06
 ! Syntax: AdBlock
-! Number of entries: 9679
+! Number of entries: 9677
 !
 ||trade-republic.acces-online.com^
 ||webtrader.aeratiqos.com^
@@ -603,7 +603,6 @@
 ||allesfurzuhause.de^
 ||allesheizung.de^
 ||allesschneider.shop^
-||allforyourlife.org^
 ||allfree.me^
 ||allgamesinone.com^
 ||allgifts.site^
@@ -5113,6 +5112,7 @@
 ||koupit-pilulky.com^
 ||koupit-pilulky.cz^
 ||koupitedpilulky.com^
+||koupitpsychedelika.cz^
 ||kowela.com^
 ||kpnukknv.shop^
 ||kpoweronline.com^
@@ -7296,7 +7296,6 @@
 ||rehaubrandstore.com^
 ||reichwahl.de^
 ||reifen-dreyer.com^
-||reifenaro.com^
 ||reifencheck.net^
 ||reifenritter.com^
 ||reifkogel24.de^
@@ -7561,6 +7560,7 @@
 ||sales-deere.de^
 ||salesappv51.de^
 ||salesdaddymasterclass.com^
+||saleshedet.click^
 ||saleshop24.shop^
 ||salesmaxxer.de^
 ||salesnaifest.net^
@@ -8843,7 +8843,6 @@
 ||trumanschuhe.com^
 ||trumerholz-store.shop^
 ||trupharmacbd.com^
-||trusted-online-generic.com^
 ||trustedcroatian.com^
 ||trustedmedstore24.com^
 ||trustedrxsolutions.com^
@@ -9267,7 +9266,6 @@
 ||wasserwelpen.de^
 ||watch-zorlu.de^
 ||watchbyhand.com^
-||watchclock.de^
 ||watchcod-nz.shop^
 ||watchdealseu.shop^
 ||watchfaceshub.com^

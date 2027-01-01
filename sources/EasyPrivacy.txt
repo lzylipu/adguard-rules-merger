@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202701010146
+! Version: 202701010921
 ! Title: EasyPrivacy
-! Last modified: 01 Jan 2027 01:46 UTC
+! Last modified: 01 Jan 2027 09:21 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 784e634fe003f2f0c1155ac49089c76471d96782
+! Commit: 054a827bb745c3361de1aed13606a12ed9c5e4ac
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -23,6 +23,8 @@
 &event_name=view_item_list&
 &EventType=DataDealImpression&
 &EventType=Impression&
+&gtm=*&cx=
+&gtm=*&gcd=
 &gtm=*&tag_exp=
 &hitType=pageview&
 &http_referer=$script,xmlhttprequest,domain=~biletomat.pl|~facebook.com|~jobscore.com
@@ -8081,6 +8083,7 @@ omni.soundestlink.com$image
 ||harborcub.com^
 ||hardsixhockey.net^
 ||harmonywing.com^
+||haverooms.com^
 ||hayweb.net^
 ||hazmatworkshop.com^
 ||headbandeau.com^
@@ -17704,7 +17707,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||run.app/events$domain=imgur.com|worldstar.com|worldstarhiphop.com
 ||rv.modanisa.com^$script
 ||rvo-cohesion.healthline.com^
-||s-cdn.anthropic.com/s.js
+||s-cdn.anthropic.com^
 ||s.dreamhost.com/67ead4DfmU/
 ||s.gofile.io^
 ||s.infogram.com^
