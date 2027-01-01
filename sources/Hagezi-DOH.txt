@@ -7,10 +7,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 30 Dec 2026 15:20 UTC
-! Version: 2026.1230.1520.04
+! Last modified: 31 Dec 2026 19:14 UTC
+! Version: 2026.1231.1914.27
 ! Syntax: AdBlock
-! Number of entries: 3562
+! Number of entries: 3563
 !
 ||ss.0001.xyz^
 ||ns.00dani.me^
@@ -2132,6 +2132,7 @@
 ||dns.niccoli.cc^
 ||dns.nick-slowinski.de^
 ||dns.nicolas.vip^
+||dns.nicolas-dorriere.fr^
 ||doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr^
 ||dns1.nielsdb.be^
 ||adguard.nielsenhost.dk^
@@ -2919,7 +2920,6 @@
 ||dns.jsd.web.id^
 ||dns.reytech.web.id^
 ||doh.this.web.id^
-||dns6.web.id^
 ||h4g3z1-doh.web.app^
 ||panser.web.id^
 ||quadrogramma.vps.webdock.cloud^
@@ -3027,6 +3027,7 @@
 ||dns.youni.win^
 ||fei.youtop.top^
 ||dus.ysbs.uk^
+||doh.yspv.ru^
 ||dns.ytpom.ru^
 ||dns2.ytpom.ru^
 ||dns.yu.dev^
