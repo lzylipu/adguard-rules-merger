@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-02 03:44:00 (UTC+8)",
+  "updated": "2027-01-02 09:54:38 (UTC+8)",
   "version": "4.0",
   "mode": "local",
   "standard": {
-    "total": 307079,
+    "total": 307165,
     "sources": {
       "GOODBYEADS-DNS": {
         "raw": 122005,
@@ -30,9 +30,9 @@
         "desc": "HaGeZi 仿冒钓鱼域名"
       },
       "AdGuard-DNS-filter": {
-        "raw": 213610,
-        "dns_ok": 213477,
-        "new": 213278,
+        "raw": 213699,
+        "dns_ok": 213566,
+        "new": 213367,
         "desc": "AdGuard 官方DNS过滤器，17.9万规则 🛡️"
       },
       "halflife-ad-pc": {
@@ -42,9 +42,9 @@
         "desc": "halflife 国内桌面端(含乘风视频广告) 🇨🇳"
       },
       "EasyPrivacy": {
-        "raw": 57340,
-        "dns_ok": 52951,
-        "new": 47965,
+        "raw": 57348,
+        "dns_ok": 52959,
+        "new": 47971,
         "desc": "EasyList 隐私追踪"
       },
       "Yoyo": {
@@ -54,7 +54,7 @@
         "desc": "Yoyo 经典广告服务器"
       }
     },
-    "whitelist_removed": 4973
+    "whitelist_removed": 4974
   },
   "whitelist": {
     "total": 8441,
@@ -63,7 +63,7 @@
     "custom_rules": 48
   },
   "full": {
-    "total": 495938,
+    "total": 496013,
     "sources": {
       "Hagezi-Pro": {
         "raw": 241761,
@@ -78,9 +78,9 @@
         "desc": "217heidai DNS规则合并（纯域名）"
       },
       "OISD-Small": {
-        "raw": 70700,
-        "dns_ok": 70700,
-        "new": 70700,
+        "raw": 70759,
+        "dns_ok": 70759,
+        "new": 70759,
         "desc": "OISD Small - Block.Don't break. 社区轻量推荐"
       },
       "1Hosts-Lite": {

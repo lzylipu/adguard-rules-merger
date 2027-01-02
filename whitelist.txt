@@ -1,6 +1,6 @@
 ! ✅ AdGuard Home Merged DNS Whitelist
 ! Auto-merged by adguard-rules-merger v4 (local mode)
-! Updated: 2027-01-02 03:44:00 (UTC+8)
+! Updated: 2027-01-02 09:54:38 (UTC+8)
 ! Sources: 4 upstream + 48 custom
 ! Rules: 8,441 (DNS-only, deduped)
 ! ============================================================
