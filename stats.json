@@ -1,0 +1,120 @@
+{
+  "updated": "2027-01-02 16:58:48 (UTC+8)",
+  "version": "4.0",
+  "mode": "local",
+  "standard": {
+    "total": 307443,
+    "sources": {
+      "GOODBYEADS-DNS": {
+        "raw": 122005,
+        "dns_ok": 122005,
+        "new": 121849,
+        "desc": "GOODBYEADS DNS去广告中文优先 🇨🇳"
+      },
+      "Hagezi-Light": {
+        "raw": 102330,
+        "dns_ok": 102330,
+        "new": 102330,
+        "desc": "HaGeZi 广告+追踪精简版"
+      },
+      "Hagezi-DOH": {
+        "raw": 3561,
+        "dns_ok": 3561,
+        "new": 3561,
+        "desc": "HaGeZi DoH绕过"
+      },
+      "Hagezi-Fake": {
+        "raw": 9691,
+        "dns_ok": 9691,
+        "new": 9691,
+        "desc": "HaGeZi 仿冒钓鱼域名"
+      },
+      "AdGuard-DNS-filter": {
+        "raw": 213805,
+        "dns_ok": 213672,
+        "new": 213473,
+        "desc": "AdGuard 官方DNS过滤器，17.9万规则 🛡️"
+      },
+      "halflife-ad-pc": {
+        "raw": 145784,
+        "dns_ok": 117128,
+        "new": 105028,
+        "desc": "halflife 国内桌面端(含乘风视频广告) 🇨🇳"
+      },
+      "EasyPrivacy": {
+        "raw": 57352,
+        "dns_ok": 52963,
+        "new": 47975,
+        "desc": "EasyList 隐私追踪"
+      },
+      "Yoyo": {
+        "raw": 3572,
+        "dns_ok": 3572,
+        "new": 3572,
+        "desc": "Yoyo 经典广告服务器"
+      }
+    },
+    "whitelist_removed": 4988
+  },
+  "whitelist": {
+    "total": 8441,
+    "unique_domains": 7887,
+    "upstream_sources": 4,
+    "custom_rules": 48
+  },
+  "full": {
+    "total": 496401,
+    "sources": {
+      "Hagezi-Pro": {
+        "raw": 239962,
+        "dns_ok": 239962,
+        "new": 239962,
+        "desc": "HaGeZi 全覆盖专业版"
+      },
+      "217heidai-DNS": {
+        "raw": 241710,
+        "dns_ok": 241709,
+        "new": 241709,
+        "desc": "217heidai DNS规则合并（纯域名）"
+      },
+      "OISD-Small": {
+        "raw": 70758,
+        "dns_ok": 70758,
+        "new": 70758,
+        "desc": "OISD Small - Block.Don't break. 社区轻量推荐"
+      },
+      "1Hosts-Lite": {
+        "raw": 3475,
+        "dns_ok": 3475,
+        "new": 3475,
+        "desc": "1Hosts Lite - badmojr 维护，专注广告追踪"
+      },
+      "DandelionSprout": {
+        "raw": 12619,
+        "dns_ok": 12366,
+        "new": 12157,
+        "desc": "DandelionSprout 反恶意软件+诈骗"
+      },
+      "Notracking": {
+        "raw": 500340,
+        "dns_ok": 500340,
+        "new": 250170,
+        "desc": "Notracking 反追踪反广告 hosts（50万规则）"
+      },
+      "StevenBlack": {
+        "raw": 85930,
+        "dns_ok": 85561,
+        "new": 85561,
+        "desc": "StevenBlack hosts 全球广告+追踪+恶意统一 hosts"
+      },
+      "hostsVN": {
+        "raw": 17886,
+        "dns_ok": 17886,
+        "new": 17886,
+        "desc": "hostsVN 越南/东亚广告+恶意软件 hosts"
+      }
+    },
+    "whitelist_removed": 0,
+    "whitelist_note": "Full edition does NOT apply whitelist"
+  }
+}
